@@ -1,0 +1,42 @@
+@import url('https://googleapis.com');
+
+@import "tailwindcss";
+
+@theme {
+  --color-matcha: #f5f6f3;
+  --color-cedar: #1a252c;
+  --color-moss: #6b7c6b;
+  --color-terracotta: #c28a6f; /* New Organic Earth Accent Color */
+}
+
+@layer base {
+  body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--color-matcha);
+    color: var(--color-cedar);
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+  
+  h1, h2, h3, h4, h5, h6, .font-serif {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+@keyframes fadeUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-100%); }
+}
+
+.animate-marquee-css {
+  animation: marquee 25s linear infinite;
+}
