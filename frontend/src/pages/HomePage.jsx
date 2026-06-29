@@ -1,6 +1,6 @@
 import React from "react";
 
-//Import Sections
+// Import Sections
 import HeroCarousel from "../components/HeroCarousel";
 import CollectionsCard from "../components/CollectionsCard";
 import ShopCategorySection from "../components/ShopCategorySection";
@@ -22,12 +22,12 @@ import NewsletterSubscribe from "../components/NewsLetter";
 import AboutUs from "../components/AboutUs";
 import NewArrivals from "../components/NewArrivalsCard";
 
-//Import Data
+// Import Data
 import { newarrivals } from "../data/newArrivalsData";
 
 export default function HomePage() {
   return (
-    <div className="w-full bg-matcha pb-0 flex flex-col gap-12 md:gap-25">
+    <div className="w-full bg-[#FAF8F5] pb-0 flex flex-col gap-16 md:gap-28 selection:bg-[#BFA38A]/20">
       
       {/* 1. HERO CAROUSEL BLOCK */}
       <section className="w-full relative overflow-x-hidden">
@@ -39,14 +39,14 @@ export default function HomePage() {
         id="collections"
         className="max-w-7xl mx-auto w-full px-4 md:px-8"
       >
-        <div className="w-full text-center mb-8 md:mb-10">
-          <h2 className="text-xl md:text-3xl font-serif font-bold tracking-[0.2em] text-cedar uppercase">
+        <div className="w-full text-center mb-10 md:mb-14">
+          <h2 className="text-xl md:text-2xl font-serif font-medium tracking-[0.2em] text-[#2C2520] uppercase">
             Our Collections
           </h2>
-          <div className="h-[1px] w-12 bg-cedar/30 mx-auto mt-4" />
+          <div className="h-[1px] w-12 bg-[#BFA38A]/40 mx-auto mt-4" />
         </div>
 
-        <div className="grid grid-cols-1 grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-12 justify-items-center">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-4 sm:gap-x-6 gap-y-12 justify-items-center">
           {card1Data.map((item, index) => (
             <CollectionsCard
               key={item.id}
@@ -61,16 +61,16 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5. SHOP BY CATEGORY SECTION */}
+      {/* 3. SHOP BY CATEGORY SECTION */}
       <section
         id="categories"
         className="max-w-7xl mx-auto w-full px-4 md:px-8"
       >
-        <div className="w-full text-center mb-8 md:mb-10">
-          <h2 className="text-xl md:text-3xl font-serif font-bold tracking-[0.2em] text-cedar uppercase">
+        <div className="w-full text-center mb-10 md:mb-14">
+          <h2 className="text-xl md:text-2xl font-serif font-medium tracking-[0.2em] text-[#2C2520] uppercase">
             Shop By Category
           </h2>
-          <div className="h-[1px] w-12 bg-cedar/30 mx-auto mt-4" />
+          <div className="h-[1px] w-12 bg-[#BFA38A]/40 mx-auto mt-4" />
         </div>
 
         <div className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-x-4 gap-y-8 justify-items-center">
@@ -85,18 +85,19 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* 4. BEST SELLERS CAROUSEL / BLOCK */}
       <BestSellers />
 
-      {/* 3. NEW ARRIVALS GRID */}
+      {/* 5. NEW ARRIVALS GRID */}
       <section className="max-w-7xl mx-auto w-full px-4 md:px-8">
-        <div className="w-full text-center mb-8 md:mb-10">
-          <h2 className="text-xl md:text-3xl font-serif font-bold tracking-[0.2em] text-cedar uppercase">
+        <div className="w-full text-center mb-10 md:mb-14">
+          <h2 className="text-xl md:text-2xl font-serif font-medium tracking-[0.2em] text-[#2C2520] uppercase">
             New Arrivals
           </h2>
-          <div className="h-[1px] w-12 bg-cedar/30 mx-auto mt-4" />
+          <div className="h-[1px] w-12 bg-[#BFA38A]/40 mx-auto mt-4" />
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-12 justify-items-center">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-4 sm:gap-x-6 gap-y-12 justify-items-center">
           {newarrivals.map((item) => (
             <NewArrivals
               key={item.id}
@@ -109,16 +110,16 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 4. KANCHIPATTU HERITAGE COLLECTION ARRANGEMENT */}
+      {/* 6. HERITAGE COLLECTION ARRANGEMENT */}
       <section
         id="heritage"
-        className="max-w-7xl mx-auto w-full px-4 md:px-8 flex flex-col gap-8 md:gap-10"
+        className="max-w-7xl mx-auto w-full px-4 md:px-8 flex flex-col gap-12"
       >
         <div className="w-full text-center">
-          <h2 className="text-xl md:text-3xl font-serif font-bold tracking-[0.2em] text-cedar uppercase">
+          <h2 className="text-xl md:text-2xl font-serif font-medium tracking-[0.2em] text-[#2C2520] uppercase">
             Heritage Collections
           </h2>
-          <div className="h-[1px] w-12 bg-cedar/30 mx-auto mt-4" />
+          <div className="h-[1px] w-12 bg-[#BFA38A]/40 mx-auto mt-4" />
         </div>
 
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-4 sm:gap-x-6 gap-y-12 justify-items-center">
@@ -134,17 +135,16 @@ export default function HomePage() {
         </div>
       </section>
 
-      
-
+      {/* 7. BRAND ESSENCE BLOCK */}
       <AboutUs />
 
-      {/* 7. SOCIAL PLATFORM TRACK DISPLAY OVERLAY */}
+      {/* 8. SOCIAL PLATFORM TRACK DISPLAY OVERLAY */}
       <section className="max-w-7xl mx-auto w-full px-4 md:px-8">
-        <div className="w-full text-center mb-8 md:mb-10">
-          <h2 className="text-xl md:text-3xl font-serif font-bold tracking-[0.2em] text-cedar uppercase">
+        <div className="w-full text-center mb-10 md:mb-14">
+          <h2 className="text-xl md:text-2xl font-serif font-medium tracking-[0.2em] text-[#2C2520] uppercase">
             Follow Our Journey
           </h2>
-          <div className="h-[1px] w-12 bg-cedar/30 mx-auto mt-4" />
+          <div className="h-[1px] w-12 bg-[#BFA38A]/40 mx-auto mt-4" />
         </div>
 
         <div className="w-full grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-3 sm:gap-4">
@@ -159,9 +159,10 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* 9. TESTIMONIALS SLIDER */}
       <CustomerReviews />
 
-      {/* FIXED: Removed any wrapper constraints around the newsletter block to guarantee it sits flush */}
+      {/* 10. NEWSLETTER FOOTER INVITATION BANNER */}
       <NewsletterSubscribe />
     </div>
   );
