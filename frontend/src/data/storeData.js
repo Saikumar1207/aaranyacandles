@@ -16,7 +16,7 @@ export const card1Data = [
       "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
   },
   {
-    id: 1,
+    id: 3,
     title: "Kanchipattu",
     subtitle: "Effortless grace for everyday style",
     imageUrl: "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
@@ -24,7 +24,7 @@ export const card1Data = [
       "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
   },
   {
-    id: 1,
+    id: 4,
     title: "Kanchipattu",
     subtitle: "Effortless grace for everyday style",
     imageUrl: "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
@@ -32,7 +32,7 @@ export const card1Data = [
       "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
   },
   {
-    id: 1,
+    id: 5,
     title: "Kanchipattu",
     subtitle: "Effortless grace for everyday style",
     imageUrl: "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
@@ -40,7 +40,7 @@ export const card1Data = [
       "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
   },
   {
-    id: 1,
+    id: 6,
     title: "Kanchipattu",
     subtitle: "Effortless grace for everyday style",
     imageUrl: "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
@@ -48,7 +48,7 @@ export const card1Data = [
       "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
   },
   {
-    id: 1,
+    id: 7,
     title: "Kanchipattu",
     subtitle: "Effortless grace for everyday style",
     imageUrl: "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
@@ -56,15 +56,7 @@ export const card1Data = [
       "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
   },
   {
-    id: 1,
-    title: "Kanchipattu",
-    subtitle: "Effortless grace for everyday style",
-    imageUrl: "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
-    hoverImageUrl:
-      "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
-  },
-  {
-    id: 1,
+    id: 8,
     title: "Kanchipattu",
     subtitle: "Effortless grace for everyday style",
     imageUrl: "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
@@ -285,32 +277,91 @@ export const galleryItems = [
 ];
 
 export const storyMilestones = [
-    {
-      id: 1,
-      tagline: "OUR STORY",
-      title: "Weaving Dreams Into Reality",
-      paragraphs: [
-        "For generations, our master craftsmen have preserved the sacred art of handloom weaving. Each Vasthram piece tells a story of ancient traditions, of skilled hands that transform silk threads into poetry, and of the timeless elegance that defines Indian heritage.",
-        "From the royal courts of Varanasi to modern celebrations, our sarees and ethnic wear carry forward a legacy of excellence. Every motif, every border, every golden zari thread is a testament to our commitment to perfection."
-      ],
-      stats: [
-        { label: "YEARS LEGACY", value: "15+" },
-        { label: "HAPPY CUSTOMERS", value: "10K+" },
-        { label: "MASTER WEAVERS", value: "200+" }
-      ]
-    },
-    {
-      id: 2,
-      tagline: "THE CRAFTSMANSHIP",
-      title: "The Golden Zari Thread",
-      paragraphs: [
-        "The soul of a Kanchipattu saree lies in its weight and the purity of its weave. Our artisans spend weeks meticulously planning the complex interlocking border designs (Korvai) to ensure no two creations are ever completely identical.",
-        "We source only authentic mulberry silk and pure metallic zari to promise an heirloom quality that can comfortably be passed down across generations with pride."
-      ],
-      stats: [
-        { label: "SILK PURITY", value: "100%" },
-        { label: "DAYS PER SAREE", value: "24+" },
-        { label: "UNIQUE MOTIFS", value: "500+" }
-      ]
-    }
-  ];
+  {
+    id: 1,
+    tagline: "OUR STORY",
+    title: "Weaving Dreams Into Reality",
+    paragraphs: [
+      "For generations, our master craftsmen have preserved the sacred art of handloom weaving. Each Vasthram piece tells a story of ancient traditions, of skilled hands that transform silk threads into poetry, and of the timeless elegance that defines Indian heritage.",
+      "From the royal courts of Varanasi to modern celebrations, our sarees and ethnic wear carry forward a legacy of excellence. Every motif, every border, every golden zari thread is a testament to our commitment to perfection.",
+    ],
+    stats: [
+      { label: "YEARS LEGACY", value: "15+" },
+      { label: "HAPPY CUSTOMERS", value: "10K+" },
+      { label: "MASTER WEAVERS", value: "200+" },
+    ],
+  },
+  {
+    id: 2,
+    tagline: "THE CRAFTSMANSHIP",
+    title: "The Golden Zari Thread",
+    paragraphs: [
+      "The soul of a Kanchipattu saree lies in its weight and the purity of its weave. Our artisans spend weeks meticulously planning the complex interlocking border designs (Korvai) to ensure no two creations are ever completely identical.",
+      "We source only authentic mulberry silk and pure metallic zari to promise an heirloom quality that can comfortably be passed down across generations with pride.",
+    ],
+    stats: [
+      { label: "SILK PURITY", value: "100%" },
+      { label: "DAYS PER SAREE", value: "24+" },
+      { label: "UNIQUE MOTIFS", value: "500+" },
+    ],
+  },
+];
+
+export const bestsellers = [
+  {
+    id: 1,
+    tag: "PURE SILK",
+    title: "Royal Banarasi Silk Saree",
+    price: "₹24,999",
+    originalPrice: "₹29,999",
+    image: "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
+  },
+  {
+    id: 2,
+    tag: "PURE SILK",
+    title: "Royal Banarasi Silk Saree",
+    price: "₹24,999",
+    originalPrice: "₹29,999",
+    image: "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
+  },
+  {
+    id: 3,
+    tag: "PURE SILK",
+    title: "Royal Banarasi Silk Saree",
+    price: "₹24,999",
+    originalPrice: "₹29,999",
+    image: "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
+  },
+  {
+    id: 4,
+    tag: "PURE SILK",
+    title: "Royal Banarasi Silk Saree",
+    price: "₹24,999",
+    originalPrice: "₹29,999",
+    image: "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
+  },
+  {
+    id: 4,
+    tag: "PURE SILK",
+    title: "Royal Banarasi Silk Saree",
+    price: "₹24,999",
+    originalPrice: "₹29,999",
+    image: "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
+  },
+  {
+    id: 4,
+    tag: "PURE SILK",
+    title: "Royal Banarasi Silk Saree",
+    price: "₹24,999",
+    originalPrice: "₹29,999",
+    image: "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
+  },
+  {
+    id: 4,
+    tag: "PURE SILK",
+    title: "Royal Banarasi Silk Saree",
+    price: "₹24,999",
+    originalPrice: "₹29,999",
+    image: "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
+  },
+];

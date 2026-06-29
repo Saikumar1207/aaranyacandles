@@ -1,7 +1,7 @@
 import React from "react";
 import { Instagram, Youtube } from "lucide-react";
 
-export default function Card4({ url, imageUrl, platform }) {
+export default function SocialMedia({ url, imageUrl, platform }) {
   return (
     <a
       href={url}

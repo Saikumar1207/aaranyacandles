@@ -4,9 +4,9 @@
 
 @theme {
   --color-matcha: #f5f6f3;
-  --color-cedar: #1a252c;
-  --color-moss: #6b7c6b;
-  --color-terracotta: #c28a6f; /* New Organic Earth Accent Color */
+  --color-cedar: #3a1b01;
+  --color-moss: #4A4F3F;
+  --color-terracotta: #9E7E4F; 
 }
 
 @layer base {

@@ -6,7 +6,7 @@ import HomePage from "./pages/HomePage";
 import Footer from "./components/Footer";
 import OurCollections from "./pages/OurCollections";
 import NewArrivals from "./pages/NewArrivals";
-import StyleGallerySection from "./pages/StyleGallerySection";
+import StyleGallery from "./pages/StyleGallery";
 
 export default function App() {
   return (
@@ -30,7 +30,7 @@ export default function App() {
             <Route path="/" element={<HomePage />} />
             <Route path="/collections" element={<OurCollections/>} />
             <Route path="/newarrivals" element={<NewArrivals/>} />
-            <Route path="/gallery" element={<StyleGallerySection />} />
+            <Route path="/gallery" element={<StyleGallery />} />
           </Routes>
         </main>
         

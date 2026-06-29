@@ -13,23 +13,25 @@ import {
 export default function Footer() {
   return (
     <footer className="w-full bg-cedar text-matcha pt-16 pb-8 px-6 md:px-12 selection:bg-amber-800 selection:text-white border-t border-cedar/10">
-      <div className="max-w-7xl mx-auto flex flex-col gap-12">
+      <div className="max-w-7xl mx-auto flex flex-col gap-10">
         {/* ================= TOP BRAND & CONTACT LAYER ================= */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pb-12 border-b border-matcha/10 items-start">
           {/* Brand Monogram Column */}
           <div className="flex flex-col gap-4">
-            <div className="flex flex-col select-none">
-              <h2 className="font-serif font-bold tracking-wide text-2xl text-white uppercase">
-                Aaranya
-              </h2>
+            <div className="flex flex-row items-center gap-4 select-none w-full max-w-xl">
+              <img
+                src="./src/Logo.jpeg"
+                alt="Aaranya"
+                className="w-40 h-40 object-cover"
+              />
+              <p className="text-matcha/80 text-xs font-light tracking-wide leading-relaxed max-w-sm">
+                Celebrating the timeless elegance of Indian craftsmanship. Each
+                piece tells a story of heritage, artistry, and grace.
+              </p>
             </div>
-            <p className="text-matcha/80 text-xs font-light tracking-wide leading-relaxed max-w-sm">
-              Celebrating the timeless elegance of Indian craftsmanship. Each
-              piece tells a story of heritage, artistry, and grace.
-            </p>
 
             {/* Direct Contact Metadata Desks */}
-            <div className="flex flex-col gap-2.5 mt-2 font-sans text-[10px] uppercase tracking-[0.25em] font-medium text-moss">
+            <div className="flex flex-col gap-2.5 mt-2 font-sans text-[10px] uppercase tracking-[0.25em] font-medium text-[#FADBD8]">
               <a
                 href="mailto:hello@aaranya.com"
                 className="flex items-center gap-2.5 hover:text-white transition-colors"
@@ -65,7 +67,7 @@ export default function Footer() {
               </div>
             </div>
             <div className="flex flex-col gap-1.5 pt-1">
-              <span className="font-sans text-[10px] uppercase tracking-[0.25em] font-medium text-moss">
+              <span className="font-sans text-[10px] uppercase tracking-[0.25em] font-medium text-[#FADBD8]">
                 Showroom Address
               </span>
               <p className="text-matcha/80 text-xs font-light tracking-wide leading-relaxed">
@@ -82,7 +84,7 @@ export default function Footer() {
             <h4 className="font-serif font-bold tracking-wide text-sm text-white">
               Shop
             </h4>
-            <nav className="flex flex-col gap-3 font-sans text-[10px] uppercase tracking-[0.25em] font-medium text-moss">
+            <nav className="flex flex-col gap-3 font-sans text-[10px] uppercase tracking-[0.25em] font-medium text-[#FADBD8]">
               <a href="#sarees" className="hover:text-white transition-colors">
                 Sarees
               </a>
@@ -106,7 +108,7 @@ export default function Footer() {
             <h4 className="font-serif font-bold tracking-wide text-sm text-white">
               Collection
             </h4>
-            <nav className="flex flex-col gap-3 font-sans text-[10px] uppercase tracking-[0.25em] font-medium text-moss">
+            <nav className="flex flex-col gap-3 font-sans text-[10px] uppercase tracking-[0.25em] font-medium text-[#FADBD8]">
               <a href="#bridal" className="hover:text-white transition-colors">
                 Bridal
               </a>
@@ -127,7 +129,7 @@ export default function Footer() {
             <h4 className="font-serif font-bold tracking-wide text-sm text-white">
               Company
             </h4>
-            <nav className="flex flex-col gap-3 font-sans text-[10px] uppercase tracking-[0.25em] font-medium text-moss">
+            <nav className="flex flex-col gap-3 font-sans text-[10px] uppercase tracking-[0.25em] font-medium text-[#FADBD8]">
               <a href="#about" className="hover:text-white transition-colors">
                 About Us
               </a>
@@ -151,7 +153,7 @@ export default function Footer() {
             <h4 className="font-serif font-bold tracking-wide text-sm text-white">
               Support
             </h4>
-            <nav className="flex flex-col gap-3 font-sans text-[10px] uppercase tracking-[0.25em] font-medium text-moss">
+            <nav className="flex flex-col gap-3 font-sans text-[10px] uppercase tracking-[0.25em] font-medium text-[#FADBD8]">
               <a href="#contact" className="hover:text-white transition-colors">
                 Contact Us
               </a>
@@ -172,13 +174,11 @@ export default function Footer() {
         </div>
 
         {/* ================= BOTTOM METADATA TRACK ROW ================= */}
-        <div className="pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 font-sans text-[10px] uppercase tracking-[0.25em] font-medium text-moss">
-          <p className="text-center sm:text-left">
-            © 2026 Aaranya 
-          </p>
+        <div className="pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 font-sans text-[10px] uppercase tracking-[0.25em] font-medium text-[#FADBD8]">
+          <p className="text-center sm:text-left">© 2026 Aaranya</p>
 
           {/* Brand Social Profiles array links */}
-          <div className="flex items-center gap-5 text-moss">
+          <div className="flex items-center gap-5 text-[#FADBD8]">
             <a
               href="https://instagram.com"
               target="_blank"

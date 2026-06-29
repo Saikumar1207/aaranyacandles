@@ -1,6 +1,6 @@
 import React from "react";
 
-import Card6 from "../components/Card6";
+import NewArrivalsCard from "../components/NewArrivalsCard";
 
 import {
   card1Data,
